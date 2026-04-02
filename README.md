@@ -1,24 +1,24 @@
-# 🚀 Developer Dashboard
+#  Developer Dashboard
 
 A lightweight, modern web application that serves as a curated hub for developer resources, documentation, and tools. 
 
 This project was built to demonstrate proficiency in configuring and managing modern frontend development workflows, build automation, and code-quality enforcement.
 
-## ✨ Features
+##  Features
 
 - **Modern & Responsive UI**: Built with HTML, CSS (Custom Properties), and Vanilla JavaScript.
 - **Dynamic Search Filtering**: Instantly filter resources by name, category, or description.
 - **Optimized Build Process**: Bundled and minified for production delivery in milliseconds.
 - **Strict Code Quality**: Fully typed formatting and logical bug prevention.
 
-## 🛠️ Tech Stack & Tooling
+## Tech Stack & Tooling
 
 - **Vite**: Lightning-fast local development server and production bundler.
 - **ESLint**: Linter configured to enforce strict code quality and catch errors.
 - **Prettier**: Code formatter ensuring consistent stylistic rules across the codebase.
 - **npm**: Package manager handling project dependencies and workflow scripts.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 developer-dashboard/
@@ -38,27 +38,19 @@ developer-dashboard/
 └── vite.config.js          # Vite build and server settings
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 ### Installation
 
-1. Clone this repository:
-   ```bash
-   git clone <your-repository-url>
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd developer-dashboard
-   ```
-3. Install the dependencies:
+1. Install the dependencies:
    ```bash
    npm install
    ```
 
-## 💻 Available Commands
+##  Available Commands
 
 In the project directory, you can run:
 
